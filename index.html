@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b23">
+<title>BioVia | Nature. Science. Human Potential.</title>
+<meta name="description" content="BioVia – botanical heritage, science and premium wellness innovation from Malaysia.">
+
+<style>
+:root {
+  --green:#102b23;
+  --green2:#1d4435;
+  --gold:#c9ad70;
+  --cream:#f6f3eb;
+  --white:#fff;
+  --text:#24372e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--cream);
+  color:var(--text);
+  line-height:1.7;
+}
+header{
+  background:var(--green);
+  color:white;
+  padding:20px 7%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+.logo{
+  font-family:Georgia,serif;
+  font-size:29px;
+  letter-spacing:5px;
+  color:var(--gold);
+}
+nav{display:flex;align-items:center;gap:22px}
+nav a{
+  color:white;text-decoration:none;
+  font-size:12px;letter-spacing:1px;
+}
+nav a:hover{color:var(--gold)}
+.lang{
+  background:transparent;color:var(--gold);
+  border:1px solid var(--gold);
+  padding:8px 12px;cursor:pointer;
+}
+.hero{
+  min-height:610px;
+  background:
+  radial-gradient(ellipse at 80% 40%,#35634a 0%,transparent 40%),
+  linear-gradient(120deg,#102b23,#1c4936 65%,#102b23);
+  color:white;
+  padding:110px 8%;
+  display:flex;
+  align-items:center;
+}
+.hero-content{max-width:720px}
+.eyebrow{
+  color:var(--gold);
+  letter-spacing:4px;
+  font-size:12px;
+  text-transform:uppercase;
+}
+h1{
+  font-family:Georgia,serif;
+  font-size:clamp(43px,7vw,76px);
+  font-weight:normal;
+  line-height:1.12;
+  margin:25px 0;
+}
+.hero p{max-width:560px;color:#e1e9e1;font-size:17px}
+.btn{
+  display:inline-block;
+  margin-top:30px;
+  padding:13px 24px;
+  background:var(--gold);
+  color:var(--green);
+  text-decoration:none;
+  font-size:12px;
+  letter-spacing:2px;
+  font-weight:bold;
+}
+section{padding:90px 8%}
+.section-title{
+  font-family:Georgia,serif;
+  font-size:clamp(32px,5vw,48px);
+  font-weight:normal;
+  color:var(--green);
+  line-height:1.2;
+  margin:12px 0 20px;
+}
+.intro{text-align:center;max-width:800px;margin:auto}
+.intro p,.copy{color:#64736a}
+.kicker{
+  color:#9b804d;
+  font-size:11px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+}
+.product{
+  background:var(--green);
+  color:white;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:55px;
+}
+.product .section-title{color:white}
+.product p{color:#d6e1d8}
+.bottle{
+  min-height:350px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:radial-gradient(ellipse,#37664a,#17392c 65%,#102b23);
+  border:1px solid #58765e;
+}
+.bottle-shape{
+  width:145px;height:255px;
+  border:2px solid #bca16a;
+  border-radius:24px 24px 15px 15px;
+  background:linear-gradient(90deg,#173e2d,#28543b,#143326);
+  box-shadow:0 25px 50px #0008;
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;color:var(--gold);
+  font-family:Georgia,serif;
+  letter-spacing:4px;font-size:22px;
+  position:relative;
+}
+.bottle-shape:before{
+  content:"";position:absolute;top:-35px;
+  width:65px;height:37px;
+  background:linear-gradient(90deg,#987b49,#e1c88e,#987b49);
+  border-radius:5px 5px 2px 2px;
+}
+.price{font-size:30px;color:var(--gold);margin-top:20px}
+.herbs{background:#fff}
+.herb-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;margin-top:40px;
+}
+.herb{
+  padding:27px 18px;
+  border:1px solid #e6e0d2;
+  background:#faf9f5;
+  min-height:150px;
+}
+.herb span{color:#a18753;font-size:11px;letter-spacing:2px}
+.herb h3{
+  font-family:Georgia,serif;
+  font-weight:normal;font-size:19px;
+  color:var(--green);margin:12px 0 5px;
+}
+.herb p{font-size:12px;color:#788078}
+.dark{
+  background:var(--green2);
+  color:white;text-align:center;
+}
+.dark .section-title{color:white}
+.dark p{color:#d9e3da;max-width:700px;margin:auto}
+.corporate{background:var(--cream)}
+.contact{
+  background:#e9e5d9;
+  text-align:center;
+}
+footer{
+  background:#0b1d17;color:#c6d1c8;
+  padding:30px 8%;text-align:center;
+  font-size:12px;
+}
+footer strong{color:var(--gold);letter-spacing:3px}
+@media(max-width:760px){
+  header{padding:17px 5%;flex-wrap:wrap}
+  nav{width:100%;overflow-x:auto;gap:17px;padding-bottom:5px}
+  nav a{white-space:nowrap}
+  .hero{min-height:540px;padding:85px 7%}
+  section{padding:65px 7%}
+  .product{grid-template-columns:1fr;gap:30px}
+  .herb-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:380px){
+  .herb-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">BIOVIA</div>
+  <nav>
+    <a href="#home" data-ms="UTAMA" data-en="HOME">UTAMA</a>
+    <a href="#story" data-ms="KISAH KAMI" data-en="OUR STORY">KISAH KAMI</a>
+    <a href="#product" data-ms="PRODUK" data-en="PRODUCT">PRODUK</a>
+    <a href="#science" data-ms="SAINS" data-en="SCIENCE">SAINS</a>
+    <a href="#contact" data-ms="HUBUNGI" data-en="CONTACT">HUBUNGI</a>
+    <button class="lang" id="language">EN</button>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="eyebrow">BOTANICAL WELLNESS · MALAYSIA</div>
+    <h1 data-ms="Warisan, Sains & Seni Kesejahteraan Selular"
+        data-en="Where Nature Meets Science.">
+      Warisan, Sains & Seni Kesejahteraan Selular
+    </h1>
+    <p data-ms="Berakar daripada warisan botani. Diterokai melalui sains moden. Membawa perspektif baharu dalam dunia kesejahteraan."
+       data-en="Rooted in botanical heritage. Explored through modern science. Bringing a new perspective to wellness.">
+      Berakar daripada warisan botani. Diterokai melalui sains moden. Membawa perspektif baharu dalam dunia kesejahteraan.
+    </p>
+    <a class="btn" href="#product" data-ms="KENALI BIOVIA V7" data-en="DISCOVER BIOVIA V7">KENALI BIOVIA V7</a>
+  </div>
+</section>
+
+<section id="story">
+  <div class="intro">
+    <div class="kicker">OUR PHILOSOPHY</div>
+    <h2 class="section-title" data-ms="Dari Alam, Untuk Generasi Masa Hadapan"
+        data-en="From Nature, For Future Generations">
+      Dari Alam, Untuk Generasi Masa Hadapan
+    </h2>
+    <p data-ms="BioVia mengangkat warisan botani dan menghubungkannya dengan pendekatan pembangunan produk moden. Kami percaya bahawa ilmu, penyelidikan dan inovasi memainkan peranan penting dalam membentuk masa depan kesejahteraan."
+       data-en="BioVia brings botanical heritage together with modern product development. We believe knowledge, research and innovation play an important role in shaping the future of wellness.">
+      BioVia mengangkat warisan botani dan menghubungkannya dengan pendekatan pembangunan produk moden. Kami percaya bahawa ilmu, penyelidikan dan inovasi memainkan peranan penting dalam membentuk masa depan kesejahteraan.
+    </p>
+  </div>
+</section>
+
+<section class="product" id="product">
+  <div class="bottle">
+    <div class="bottle-shape">BIOVIA<br>V7</div>
+  </div>
+  <div>
+    <div class="kicker">PREMIUM BOTANICAL ELIXIR</div>
+    <h2 class="section-title">BioVia V7</h2>
+    <p data-ms="Gabungan tujuh pilihan botani daripada pelbagai tradisi herba, dibangunkan dengan identiti moden dan pendekatan pembangunan produk yang teliti."
+       data-en="A combination of seven selected botanicals from diverse herbal traditions, developed with a modern identity and a considered product development approach.">
+      Gabungan tujuh pilihan botani daripada pelbagai tradisi herba, dibangunkan dengan identiti moden dan pendekatan pembangunan produk yang teliti.
+    </p>
+    <div class="price">RM155</div>
+    <a class="btn" href="#contact" data-ms="PERTANYAAN PRODUK" data-en="PRODUCT ENQUIRY">PERTANYAAN PRODUK</a>
+  </div>
+</section>
+
+<section class="herbs" id="botanicals">
+  <div class="intro">
+    <div class="kicker">THE BOTANICAL MATRIX</div>
+    <h2 class="section-title" data-ms="Tujuh Herba Pilihan" data-en="Seven Selected Botanicals">Tujuh Herba Pilihan</h2>
+    <p data-ms="Mengenali sumber botani yang membentuk identiti BioVia V7."
+       data-en="Discover the botanical ingredients that shape the identity of BioVia V7.">
+      Mengenali sumber botani yang membentuk identiti BioVia V7.
+    </p>
+  </div>
+  <div class="herb-grid">
+    <article class="herb"><span>01 / BOTANICAL</span><h3>Belalai Gajah</h3><p>Clinacanthus nutans</p></article>
+    <article class="herb"><span>02 / BOTANICAL</span><h3>Jintan Hitam</h3><p>Nigella sativa</p></article>
+    <article class="herb"><span>03 / BOTANICAL</span><h3>Kelor</h3><p>Moringa oleifera</p></article>
+    <article class="herb"><span>04 / BOTANICAL</span><h3>Safron</h3><p>Crocus sativus</p></article>
+    <article class="herb"><span>05 / BOTANICAL</span><h3>Tongkat Ali</h3><p>Eurycoma longifolia</p></article>
+    <article class="herb"><span>06 / BOTANICAL</span><h3>Kurma</h3><p>Phoenix dactylifera</p></article>
+    <article class="herb"><span>07 / BOTANICAL</span><h3>Misai Kucing</h3><p>Orthosiphon aristatus</p></article>
+  </div>
+</section>
+
+<section class="dark" id="science">
+  <div class="kicker">SCIENCE & INNOVATION</div>
+  <h2 class="section-title" data-ms="Tradisi Botani, Pendekatan Moden"
+      data-en="Botanical Heritage, Modern Approach">
+    Tradisi Botani, Pendekatan Moden
+  </h2>
+  <p data-ms="BioVia memberi perhatian kepada pembangunan formulasi, proses penyelidikan dan penilaian kestabilan produk sebagai sebahagian daripada perjalanan inovasi."
+     data-en="BioVia focuses on formulation development, research processes and product stability evaluation as part of its innovation journey.">
+    BioVia memberi perhatian kepada pembangunan formulasi, proses penyelidikan dan penilaian kestabilan produk sebagai sebahagian daripada perjalanan inovasi.
+  </p>
+</section>
+
+<section class="corporate" id="corporate">
+  <div class="intro">
+    <div class="kicker">BIOVIA HOLDINGS</div>
+    <h2 class="section-title" data-ms="Membina Masa Depan Kesejahteraan"
+        data-en="Building the Future of Wellness">
+      Membina Masa Depan Kesejahteraan
+    </h2>
+    <p data-ms="Visi BioVia merangkumi pengembangan portfolio produk, rangkaian pengedaran antarabangsa, kerjasama strategik dan ekosistem kesejahteraan yang lebih menyeluruh."
+       data-en="BioVia's vision includes portfolio expansion, international distribution networks, strategic partnerships and a more comprehensive wellness ecosystem.">
+      Visi BioVia merangkumi pengembangan portfolio produk, rangkaian pengedaran antarabangsa, kerjasama strategik dan ekosistem kesejahteraan yang lebih menyeluruh.
+    </p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="kicker">CONNECT WITH BIOVIA</div>
+  <h2 class="section-title" data-ms="Mari Berhubung" data-en="Let's Connect">Mari Berhubung</h2>
+  <p data-ms="Untuk pertanyaan produk, kerjasama dan maklumat korporat, hubungi pasukan BioVia."
+     data-en="For product enquiries, partnerships and corporate information, connect with the BioVia team.">
+    Untuk pertanyaan produk, kerjasama dan maklumat korporat, hubungi pasukan BioVia.
+  </p>
+  <a class="btn" href="mailto:info@biovia.my">EMAIL BIOVIA</a>
+</section>
+</main>
+
+<footer>
+  <strong>BIOVIA</strong>
+  <p>© <span id="year"></span> BioVia Holdings Sdn. Bhd. All rights reserved.</p>
+  <p>Nature. Science. Human Potential.</p>
+</footer>
+
+<script>
+let english = false;
+document.getElementById("language").addEventListener("click",function(){
+  english = !english;
+  document.documentElement.lang = english ? "en" : "ms";
+  document.querySelectorAll("[data-ms]").forEach(function(el){
+    el.textContent = english ? el.dataset.en : el.dataset.ms;
+  });
+  this.textContent = english ? "BM" : "EN";
+});
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
